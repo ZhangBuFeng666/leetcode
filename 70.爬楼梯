@@ -1,0 +1,11 @@
+int climbStairs(int n) {
+    int p = 1,q=0,r=1;
+    for(;r<=n;r++){
+        int tmp = p;
+        p = q+p;
+        q = tmp;
+    }
+    return p;
+}
+
+// 看了题解
